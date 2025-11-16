@@ -1,0 +1,41 @@
+CRITICAL - 2025-10-06 02:38:11 --> Error: Call to undefined function App\Controllers\csrf_verify()
+[Method: POST, Route: contact/send]
+in APPPATH/Controllers/Contact.php on line 27.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Contact->send()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Contact))
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-06 02:38:17 --> Error: Call to undefined function App\Controllers\csrf_verify()
+[Method: POST, Route: contact/send]
+in APPPATH/Controllers/Contact.php on line 27.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Contact->send()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Contact))
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-06 02:50:02 --> Error: Call to undefined function App\Controllers\csrf_verify()
+[Method: POST, Route: contact/send]
+in APPPATH/Controllers/Contact.php on line 27.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Contact->send()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Contact))
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-06 02:51:01 --> Error: Call to undefined function App\Controllers\csrf_verify()
+[Method: POST, Route: contact/send]
+in APPPATH/Controllers/Contact.php on line 27.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Contact->send()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Contact))
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-10-06 03:22:01 --> Email error: Undefined array key "timestamp"
+ERROR - 2025-10-06 03:22:52 --> Email error: Undefined array key "timestamp"
+ERROR - 2025-10-06 03:22:58 --> Email error: Undefined array key "timestamp"
+ERROR - 2025-10-06 03:23:04 --> Email error: Undefined array key "timestamp"
+ERROR - 2025-10-06 03:24:11 --> Email error: Undefined array key "timestamp"

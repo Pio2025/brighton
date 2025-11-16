@@ -1,0 +1,8 @@
+[22-Sep-2025 15:40:10 America/Boise] PHP Fatal error:  Uncaught Error: Class "Config\Paths" not found in /home3/vbgwpgmy/public_html/uat_clearviewarchitects/public/index.php:56
+Stack trace:
+#0 {main}
+  thrown in /home3/vbgwpgmy/public_html/uat_clearviewarchitects/public/index.php on line 56
+[22-Sep-2025 15:40:12 America/Boise] PHP Fatal error:  Uncaught Error: Class "Config\Paths" not found in /home3/vbgwpgmy/public_html/uat_clearviewarchitects/public/index.php:56
+Stack trace:
+#0 {main}
+  thrown in /home3/vbgwpgmy/public_html/uat_clearviewarchitects/public/index.php on line 56
